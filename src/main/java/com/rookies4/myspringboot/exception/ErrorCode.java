@@ -35,4 +35,5 @@ public enum ErrorCode {
     public String formatMessage(Object... args) {
         return String.format(messageTemplate, args);
     }
+    //test
 }
